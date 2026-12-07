@@ -23,4 +23,4 @@ User-agent: Google-Extended
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://alphafuelpro.vercel.app/sitemap.xml
+Sitemap: https://alphafulpro.vercel.app//sitemap.xml
