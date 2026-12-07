@@ -1,0 +1,29 @@
+# AlphaFuel Pro Independent Guide
+
+> Independent, affiliate-funded information site about AlphaFuel Pro, a herbal dietary supplement for men's vitality. Not the manufacturer or seller. Facts checked 7 December 2026.
+
+## Key facts
+- Capsules, 60 per bottle; the vendor calls one bottle a 30-day supply.
+- No allergen or full Supplement Facts information is published.
+- Bought online from the vendor's order page; BuyGoods runs checkout.
+- Refund via RMA within 60 days of purchase; buyer pays return shipping.
+- We located no clinical trial of the finished AlphaFuel Pro capsule.
+- Label lines (per serving): Stinging Nettle (Urtica dioica); Tongkat Ali (Eurycoma longifolia); Epimedium (Horny Goat Weed); Saw Palmetto (Serenoa repens); Wild Yam Root Extract; Boron; Sarsaparilla Root Extract
+- Prices per order page: 2 Bottles $64/bottle, total $128 (Small shipping fee), 6 Bottles $49/bottle, total $294 (Free US shipping), 3 Bottles $59/bottle, total $177 (Free US shipping)
+- Seller guarantee: 60 days (seller terms apply)
+- Sold through the official website; BuyGoods is the retailer
+
+## Main pages
+- [Home](https://alphafuelpro.vercel.app/): overview and product information
+- [Benefits](https://alphafuelpro.vercel.app/#benefits)
+- [How It Works](https://alphafuelpro.vercel.app/#how-it-works)
+- [Ingredients](https://alphafuelpro.vercel.app/#ingredients)
+- [Pricing](https://alphafuelpro.vercel.app/#pricing)
+- [FAQ](https://alphafuelpro.vercel.app/#faqs)
+- [Sources](https://alphafuelpro.vercel.app/#sources): educational resources
+- [Privacy Policy](https://alphafuelpro.vercel.app/privacy-policy/)
+- [Terms of Use](https://alphafuelpro.vercel.app/terms-of-use/)
+- [FDA Disclaimer](https://alphafuelpro.vercel.app/fda-disclaimer/)
+- [Affiliate Disclosure](https://alphafuelpro.vercel.app/affiliate-disclosure/)
+- [Shipping Policy](https://alphafuelpro.vercel.app/shipping-policy/)
+- [Refund Policy](https://alphafuelpro.vercel.app/refund-policy/)
