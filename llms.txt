@@ -14,16 +14,16 @@
 - Sold through the official website; BuyGoods is the retailer
 
 ## Main pages
-- [Home](https://alphafuelpro.vercel.app/): overview and product information
-- [Benefits](https://alphafuelpro.vercel.app/#benefits)
-- [How It Works](https://alphafuelpro.vercel.app/#how-it-works)
-- [Ingredients](https://alphafuelpro.vercel.app/#ingredients)
-- [Pricing](https://alphafuelpro.vercel.app/#pricing)
-- [FAQ](https://alphafuelpro.vercel.app/#faqs)
-- [Sources](https://alphafuelpro.vercel.app/#sources): educational resources
-- [Privacy Policy](https://alphafuelpro.vercel.app/privacy-policy/)
-- [Terms of Use](https://alphafuelpro.vercel.app/terms-of-use/)
-- [FDA Disclaimer](https://alphafuelpro.vercel.app/fda-disclaimer/)
-- [Affiliate Disclosure](https://alphafuelpro.vercel.app/affiliate-disclosure/)
-- [Shipping Policy](https://alphafuelpro.vercel.app/shipping-policy/)
-- [Refund Policy](https://alphafuelpro.vercel.app/refund-policy/)
+- [Home](https://alphafulpro.vercel.app//): overview and product information
+- [Benefits](https://alphafulpro.vercel.app//#benefits)
+- [How It Works](https://alphafulpro.vercel.app//#how-it-works)
+- [Ingredients](https://alphafulpro.vercel.app//#ingredients)
+- [Pricing](https://alphafulpro.vercel.app//#pricing)
+- [FAQ](https://alphafulpro.vercel.app//#faqs)
+- [Sources](https://alphafulpro.vercel.app//#sources): educational resources
+- [Privacy Policy](https://alphafulpro.vercel.app//privacy-policy/)
+- [Terms of Use](https://alphafulpro.vercel.app//terms-of-use/)
+- [FDA Disclaimer](https://alphafulpro.vercel.app//fda-disclaimer/)
+- [Affiliate Disclosure](https://alphafulpro.vercel.app//affiliate-disclosure/)
+- [Shipping Policy](https://alphafulpro.vercel.app//shipping-policy/)
+- [Refund Policy](https://alphafulpro.vercel.app//refund-policy/)
